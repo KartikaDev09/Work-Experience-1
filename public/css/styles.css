@@ -249,6 +249,12 @@ img {
   right: 20px;
   top: 10px;
   padding: 8px;  
+  transition: transform 0.2s ease;
+  
+}
+
+.btn__menu--close:hover {
+  transform: scaleX(1.2);
 }
 
 
