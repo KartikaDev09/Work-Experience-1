@@ -865,6 +865,11 @@ img {
     flex-direction: column-reverse;
   }
 
+  .playbook-grid {
+    display: flex;
+    flex-direction: column;
+  }
+
   .feature-row {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -904,5 +909,11 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 375px) {
+  .menu__links {
+    padding: 0 8px;
   }
 }
