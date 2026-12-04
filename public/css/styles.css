@@ -184,8 +184,7 @@ img {
 
 .menu__backdrop {
   position: absolute;
-  /* background-color: #1f1a17; */
-  background-color: orange;
+  background-color: #1f1a17;  
   inset: 0;
   z-index: 100;
   display: flex;
@@ -239,6 +238,10 @@ img {
 
 .menu__link:hover::after {
   width: 100%;
+}
+
+.menu__link.btn:hover::after {
+  width: 0;
 }
 
 .btn__menu--close {
@@ -345,8 +348,9 @@ img {
 }
 
 .hero-media {
-  width: 600px;
-  flex-shrink: 0;
+  width: 100%;
+  max-width: 600px;
+  flex-shrink: 1;
 }
 
 .hero-image {
@@ -854,6 +858,11 @@ img {
 
   .section {
     padding: 64px 0;
+  }
+
+  .hero-inner {
+    display: flex;
+    flex-direction: column-reverse;
   }
 
   .feature-row {
