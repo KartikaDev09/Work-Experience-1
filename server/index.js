@@ -25,3 +25,13 @@ app.post('/contact', (req, res) => {
 app.listen(PORT, () => {
   console.log(`Calico Media site running at http://localhost:${PORT}`);
 });
+
+// this part is for the open and close .menu__backdrop
+function openMenu() {
+  document.body.classList += " menu--open"
+};
+
+function closeMenu() {
+  document.body.classList.remove('menu--open')
+};
+
