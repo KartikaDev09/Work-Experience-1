@@ -844,7 +844,7 @@ img {
 }
 
 @media (max-width: 855px) {
-  .nav-links {
+  .site-header--home .nav-links {
     display: none;
   }
 
