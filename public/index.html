@@ -10,6 +10,11 @@
     />
 
     <link rel="stylesheet" href="css/styles.css" />
+    <script
+      src="https://kit.fontawesome.com/457fcf0219.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./js/index.js" defer></script>
   </head>
   <body>
     <header class="site-header site-header--home">
@@ -26,6 +31,51 @@
             <li><a href="contact.html">Contact</a></li>
             <li><a class="btn" href="contact.html">Book a demo</a></li>
           </ul>
+          <!-- burger Menu -->
+          <button class="btn__menu" onclick="openMenu()">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <!-- Menu Backdrop -->
+          <div class="menu__backdrop">
+            <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+              <i class="fas fa-times"></i>
+            </button>
+            <ul class="menu__links">
+              <li class="menu__list">
+                <a href="#playbook" class="menu__link" onclick="closeMenu()"
+                  >Growth playbook</a
+                >
+              </li>
+              <li class="menu__list">
+                <a href="features.html" class="menu__link" onclick="closeMenu()"
+                  >Features</a
+                >
+              </li>
+              <li class="menu__list">
+                <a href="pricing.html" class="menu__link" onclick="closeMenu()"
+                  >Pricing</a
+                >
+              </li>
+              <li class="menu__list">
+                <a href="about.html" class="menu__link" onclick="closeMenu()"
+                  >About</a
+                >
+              </li>
+              <li class="menu__list">
+                <a href="contact.html" class="menu__link" onclick="closeMenu()"
+                  >Contact</a
+                >
+              </li>
+              <li class="menu__list">
+                <a
+                  href="contact.html"
+                  class="menu__link btn"
+                  onclick="closeMenu()"
+                  >Book a demo</a
+                >
+              </li>
+            </ul>
+          </div>
         </nav>
       </div>
     </header>
@@ -54,9 +104,9 @@
               class="hero-image"
               src="images/hero-weekly-plan-900.webp"
               srcset="
-              images/hero-weekly-plan-480.webp 480w,
-              images/hero-weekly-plan-900.webp 900w,
-              images/hero-weekly-plan-1400.webp 1400w
+                images/hero-weekly-plan-480.webp   480w,
+                images/hero-weekly-plan-900.webp   900w,
+                images/hero-weekly-plan-1400.webp 1400w
               "
               sizes="(max-width:600px) 100vw, 900px"
               alt="A business owner at her desk with a laptop and an open planner"
@@ -91,14 +141,13 @@
               <img
                 src="images/Growthcharts-laptop-tea-900.webp"
                 srcset="
-                images/Growthcharts-laptop-tea-480.webp 480w,
-                images/Growthcharts-laptop-tea-900.webp 900w,
-                images/Growthcharts-laptop-tea-1400.webp 1400w
+                  images/Growthcharts-laptop-tea-480.webp   480w,
+                  images/Growthcharts-laptop-tea-900.webp   900w,
+                  images/Growthcharts-laptop-tea-1400.webp 1400w
                 "
                 sizes="(max-width: 768px) calc(100vw - 48px),
                       (max-width: 1200px) calc(50vw - 56px),
                       544px"
-
                 alt="Growth charts on a laptop and phone beside a cup of tea"
                 loading="lazy"
               />
@@ -120,9 +169,9 @@
               <img
                 src="images/Feature-growth-plan-900.webp"
                 srcset="
-                images/Feature-growth-plan-480.webp 480w,
-                images/Feature-growth-plan-900.webp 900w,
-                images/Feature-growth-plan-1400.webp 1400w
+                  images/Feature-growth-plan-480.webp   480w,
+                  images/Feature-growth-plan-900.webp   900w,
+                  images/Feature-growth-plan-1400.webp 1400w
                 "
                 sizes="(max-width: 768px) calc(100vw - 48px),
 		                  (max-width: 1200px) calc(50vw - 56px),
@@ -147,9 +196,9 @@
               <img
                 src="images/feature-monday-checkin-900.webp"
                 srcset="
-                images/feature-monday-checkin-480.webp 480w,
-                images/feature-monday-checkin-900.webp 900w,
-                images/feature-monday-checkin-1400.webp 1400w
+                  images/feature-monday-checkin-480.webp   480w,
+                  images/feature-monday-checkin-900.webp   900w,
+                  images/feature-monday-checkin-1400.webp 1400w
                 "
                 sizes="(max-width: 768px) calc(100vw - 48px),
 		                  (max-width: 1200px) calc(50vw - 56px),
