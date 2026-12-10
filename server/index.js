@@ -14,6 +14,16 @@ app.post('/contact', (req, res) => {
   const email = (req.body.email || '').trim();
   const message = (req.body.message || '').trim();
 
+// Read the spam-check fields sent by the browser.
+  const website = (req.body.website || '').trim();
+  const loadedAt = Number(req.body.loadedAt);
+  const elapsedMs = Date.now() - loadedAt;
+// for suspected spam, return the usual success response,
+// but do not pass the submission to support
+  if (website || !Number.isFinite(loadedAt) || elapsedMs < 3000) {
+    return res.json({ ok: true });
+  }
+
   if (!name || !email || !message) {
     return res.status(400).json({ ok: false, error: 'Please fill in your name, email and message.' });
   }

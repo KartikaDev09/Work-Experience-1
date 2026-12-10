@@ -1,5 +1,6 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
+form.dataset.loadedAt = Date.now().toString();
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
@@ -10,7 +11,8 @@ form.addEventListener('submit', async (event) => {
   statusEl.className = 'form-status';
 
   const data = Object.fromEntries(new FormData(form));
-
+// add spam-check values before sending the request
+  data.loadedAt = form.dataset.loadedAt;
   try {
     const response = await fetch('/contact', {
       method: 'POST',
